@@ -32,3 +32,16 @@ Executed strictly causally (`t-1` signals -> `t` execution) across 40 assets und
 ```bash
 pip install -r requirements.txt
 python run_benchmark.py
+## Citation
+```bibtex
+@misc{zanaty2026hmzneo,
+  title={HMZ NEO: Structured Inductive Biases, Sequential Safety Shields, and Intraday Human-in-the-Loop Learning in Non-Stationary Emerging Equity Markets},
+  author={Zanaty, Moustafa},
+  year={2026},
+  month={dec},
+  publisher={Zenodo},
+  version={2.0},
+  doi={10.5281/zenodo.25566133},
+  url={https://doi.org/10.5281/zenodo.25566133}
+}
+```
