@@ -3,7 +3,8 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25566133.svg)](https://doi.org/10.5281/zenodo.25566133)
 
 Companion open-source benchmark for the working paper:
-> **HMZ NEO: Structured Inductive Biases, Sequential Safety Shields, and Intraday Human-in-the-Loop Learning in Non-Stationary Emerging Equity Markets**
+> **HMZ NEO: Structured Inductive Biases, Sequential Safety [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25566133-007ec6.svg)](https://doi.org/10.5281/zenodo.25566133)
+>  and Intraday Human-in-the-Loop Learning in Non-Stationary Emerging Equity Markets**
 > *Moustafa Zanaty - Working Paper v2.0 (December 2026)* — **DOI:** [10.5281/zenodo.25566133](https://doi.org/10.5281/zenodo.25566133)
 
 ## Verified Multi-Seed Results (5 Independent 10-Year Worlds, 12,500 OOS Sessions)
