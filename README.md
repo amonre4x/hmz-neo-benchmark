@@ -3,7 +3,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25566133.svg)](https://doi.org/10.5281/zenodo.25566133)
 
 Companion open-source benchmark for the working paper:
-> **HMZ NEO: Structured Inductive Biases, Sequential Safety [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25566133-007ec6.svg)](https://doi.org/10.5281/zenodo.25566133)
+> **HMZ NEO: Structured Inductive Biases, Sequential Safety Shields, and Intraday Human-in-the-Loop Learning in Non-Stationary Emerging Equity Markets**
 >  and Intraday Human-in-the-Loop Learning in Non-Stationary Emerging Equity Markets**
 > *Moustafa Zanaty - Working Paper v2.0 (December 2026)* — **DOI:** [10.5281/zenodo.25566133](https://doi.org/10.5281/zenodo.25566133)
 
@@ -27,8 +27,6 @@ Executed strictly causally (`t-1` signals -> `t` execution) across 40 assets und
 4. **Controlled Deep-Learning Ablation (`run_purged_mlp_baseline`)**: Expanding walk-forward `8 -> 12(tanh) -> 1` neural network with L2 regularization (`lambda=0.03`) and a strict **20-session purge/embargo gap**.
 5. **Deflated Sharpe Ratio (`deflated_sharpe_ratio`)**: Bailey & Lopez de Prado (2014) correction for skewness, kurtosis, and `N=30` effective trials.
 6. **Prospective Cryptographic Live Audit (`live_audit/`)**: Append-only `SHA-256` commitment ledger verifying macro shield states and leader digests independently.
-
-## Quickstart (< 10 Seconds)
 
 ## Quickstart (< 10 Seconds)
 
