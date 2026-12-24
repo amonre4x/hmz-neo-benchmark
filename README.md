@@ -1,10 +1,14 @@
 # HMZ NEO - Open Reproducibility Benchmark (v2.0)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25566133.svg)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25566133.svg)(https://doi.org/10.5281/zenodo.25566133)
+[![SSRN](https://img.shields.io/badge/SSRN-7858626-blue)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7858626)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25566133.svg)](https://doi.org/10.5281/zenodo.25566133)
+- **Archival Zenodo DOI (v2.0):** https://doi.org/10.5281/zenodo.25566133
+- **SSRN Preprint (Abstract ID 7858626):** https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7858626
 
 Companion open-source benchmark for the working paper:
 > **HMZ NEO: Structured Inductive Biases, Sequential Safety Shields, and Intraday Human-in-the-Loop Learning in Non-Stationary Emerging Equity Markets**
->  and Intraday Human-in-the-Loop Learning in Non-Stationary Emerging Equity Markets**
+
 > *Moustafa Zanaty - Working Paper v2.0 (December 2026)* — **DOI:** [10.5281/zenodo.25566133](https://doi.org/10.5281/zenodo.25566133)
 
 ## Verified Multi-Seed Results (5 Independent 10-Year Worlds, 12,500 OOS Sessions)
@@ -39,13 +43,14 @@ python run_benchmark.py
 
 ```bibtex
 @misc{zanaty2026hmzneo,
-  title={HMZ NEO: Structured Inductive Biases, Sequential Safety Shields, and Intraday Human-in-the-Loop Learning in Non-Stationary Emerging Equity Markets},
-  author={Zanaty, Moustafa},
-  year={2026},
-  month={dec},
-  publisher={Zenodo},
-  version={2.0},
-  doi={10.5281/zenodo.25566133},
-  url={[https://doi.org/10.5281/zenodo.25566133](https://doi.org/10.5281/zenodo.25566133)}
+  title     = {HMZ NEO: Structured Inductive Biases, Sequential Safety Shields, and Intraday Human-in-the-Loop Learning in Non-Stationary Emerging Equity Markets},
+  author    = {Zanaty, Moustafa},
+  year      = {2026},
+  month     = {dec},
+  publisher = {Zenodo},
+  version   = {2.0},
+  doi       = {10.5281/zenodo.25566133},
+  url       = {https://doi.org/10.5281/zenodo.25566133},
+  note      = {SSRN Preprint Abstract ID: 7858626}
 }
 ```
